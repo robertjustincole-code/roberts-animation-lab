@@ -1,5 +1,5 @@
-appId: com.eagle-animation.app
-productName: Eagle Animation
+appId: com.robertsanimationlab.app
+productName: Robert's Animation Lab
 #compression: maximum
 nativeRebuilder: legacy
 
@@ -47,8 +47,8 @@ mac:
   # electron-builder.legacy.yaml, which packages Electron 37.
   minimumSystemVersion: '13.0'
   x64ArchFiles: "**/{node_modules/@img,node_modules/ffmpeg-static,node_modules/sharp,toucan-camera-server/bin}/**"
-  artifactName: Eagle-Animation-${version}-mac.${ext}
-  executableName: Eagle Animation
+  artifactName: Roberts-Animation-Lab-${version}-mac.${ext}
+  executableName: Roberts Animation Lab
   category: public.app-category.photography
   icon: out/renderer/icon-mac.icns
   extendInfo:
