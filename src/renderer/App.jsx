@@ -9,12 +9,15 @@ import ShortcutsView from '@views/Shortcuts';
 import SyncListView from '@views/SyncList';
 import { MemoryRouter as Router, Route, Routes } from 'react-router-dom';
 
+import RobertLab from './RobertLab';
+
 const App = () => {
   // Keep the screen awake while the app is open
   useWakeLock();
 
   return (
     <CustomErrorBoundary>
+      <RobertLab>
       <Container>
         <Router>
           <Routes>
@@ -28,6 +31,7 @@ const App = () => {
           </Routes>
         </Router>
       </Container>
+      </RobertLab>
     </CustomErrorBoundary>
   );
 };
